@@ -32,12 +32,51 @@ Essa é a parte de gerenciamento do cluster. Nela estão as etapas necessárias 
  - [NFS Nodes]()
  - [Compute Nodes]()
 
+# TODO List:
+ - [ ] alexandria1
+   - [ ] Adicionar mais SSDs/HDDs
+   - [ ] Formatar Rocky 9.5
+   - [ ] Configurar IP
+   - [ ] Instalar zfs
+   - [ ] Instalar NFS
+   - [ ] Configurar LDAP
+   - [ ] Formatar /dfs/scratch com raid-z
+   - [ ] Implementar quotas em scratch
+   - [ ] Bloquear acesso de users via ssh (apenas admin), e outros serviços
+   - [ ] Formatar /dfs/etc
+   - [ ] Mover config files globais para /dfs/etc
 
-## Ferramentas
- - [Ansible (gerenciando deps)](link)
- - [Slurm ()](link)
- - [Linux Environment Modules](link)
- - [Lustre (storage distribuído)](link)
- - [Reporting (métricas de uso do cluster)](link)
- - [Politica de filas (Mudanças e explicações)](link)
- - [TODO](link)
+ - [ ] ostia1
+   - [ ] Formatar Rocky 9.5
+   - [ ] Configurar IP
+   - [ ] Configurar LDAP
+   - [ ] Montar /dfs/etc
+   - [ ] Criar local cache para /dfs/etc
+   - [ ] Resolver links para /dfs/etc
+   - [ ] Montar /dfs/scratch
+   - [ ] Criar local cache para /dfs/scratch (precisa?)
+   - [ ] Instalar slurm client
+
+ - [ ] roma1
+   - [ ] Formatar Rocky 9.5
+   - [ ] Configurar IP
+   - [ ] Configurar LDAP
+   - [ ] Montar /dfs/etc
+   - [ ] Criar local cache para /dfs/etc
+   - [ ] Resolver links para /dfs/etc
+   - [ ] Instalar slurm
+
+
+ - [ ] gorgonas
+   - [ ] Escolher uma gorgona vitima para testes
+   - [ ] Formatar Rocky 9.5
+   - [ ] Configurar LDAP
+   - [ ] Montar /dfs/etc
+   - [ ] Criar local cache para /dfs/etc
+   - [ ] Resolver links para /dfs/etc
+   - [ ] Montar /dfs/scratch
+   - [ ] Criar local cache para /dfs/scratch (precisa?)
+   - [ ] Instalar slurm client
+
+
+
