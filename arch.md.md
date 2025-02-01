@@ -6,7 +6,7 @@ SONIC2 is composed of two main services: Slurm and NFS.
  - Login: ostia nodes
  - Management: roma nodes
  - NFS: alexandria nodes
- - Compute:
+ - Compute: gorgona nodes
 
 ## Network
  - No DHCP/DNS used
