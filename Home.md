@@ -26,7 +26,7 @@ Também temos um [FAQ](user/faq.md) com material recente. Favor ler as dúvidas 
 # Management
 Essa é a parte de gerenciamento do cluster. Nela estão as etapas necessárias para montar o cluster do zero, ou fazer manutneção no mesmo. Se você não está prestando manutenção no cluster, não precisa ler nada daqui para baixo.
 
- - [Arquitetura](arch.md)
+ - [Arquitetura](Architecture)
  - [Management Nodes]()
  - [Login Nodes]()
  - [NFS Nodes]()
