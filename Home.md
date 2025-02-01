@@ -4,8 +4,8 @@ Este é o cluster de alto desempenho do laboratório SPEED do DCC/UFMG. Nele tem
 Também temos um [FAQ](user/faq.md) com material recente. Favor ler as dúvidas existentes caso tenha problemas. Naturalmente, por mais que tentemos, haverão gaps de informações nesta documentação, assim como possíveis problemas não recorrentes. Neste caso, pode-se pedir ajuda no grupo do Telegram, tentando se atentar a algumas [recomendações de etiqueta de perguntas](user/perguntas.md)
 
 ## Caindo de Paraquedas
- - [Acessando o cluster](user/acesso.md)
- - [Quick Start](user/quick-start)
+ - [Acessando o cluster](start/acesso.md)
+ - [Quick Start](start/quick-start.md)
 
 ## Entendendo um Pouco Mais
  - [Como funciona?](user/como-funciona.md)
